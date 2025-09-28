@@ -1,0 +1,21 @@
+.gitmodules
+.editorconfig
+
+# build output
+dist/
+
+# generated types
+.vscode/
+.idea/
+
+# dependencies
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# macOS-specific files
+.DS_Store
+._*
+.next/
+
